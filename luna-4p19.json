@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1796783008,
-      "filename": "lineage-22.2-20261209-UNOFFICIAL-zkrab-v1.24a-luna.zip",
-      "id": "fbc84429c13da46b8352f395c3dbbd6722a68edbd4fe7f9c7f82f776da2f2313",
+      "datetime": 1797985610,
+      "filename": "lineage-22.2-20261223-UNOFFICIAL-zkrab-v1.25a-luna.zip",
+      "id": "3bd27fc7a9dfa6bdbefd25438c327f1d8ab9a9ce4bc177bc4ef7f41828811340",
       "romtype": "unofficial",
-      "size": 1047493457,
-      "url": "https://github.com/Lineage-BBKey2LE/distribution/releases/download/v1.24a/lineage-22.2-20261209-UNOFFICIAL-zkrab-v1.24a-luna.zip",
+      "size": 1048770502,
+      "url": "https://github.com/Lineage-BBKey2LE/distribution/releases/download/v1.25a/lineage-22.2-20261223-UNOFFICIAL-zkrab-v1.25a-luna.zip",
       "version": "22.2"
     }
   ]
